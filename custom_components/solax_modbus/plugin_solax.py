@@ -1287,6 +1287,9 @@ def autorepeat_function_powercontrolmode8_recompute(initval: int, descr: Any, da
             # Apply the user bias. This is a fixed constant so is applied after the target is calculated.
             pushmode_power = pushmode_power + pushmode_bias
 
+        # Apply the user bias. This is a fixed constant so is applied after the target is calculated.
+        pushmode_power = pushmode_power + pushmode_bias
+
         # Final debug and state
         net_flow = min(pvlimit, pv) + grid_balance + pushmode_power
         _LOGGER.debug(
