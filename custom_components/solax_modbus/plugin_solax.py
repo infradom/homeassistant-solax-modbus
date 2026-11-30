@@ -1283,7 +1283,7 @@ def autorepeat_function_powercontrolmode8_recompute(initval: int, descr: Any, da
             pushmode_power = 0
 
             _LOGGER.debug("[Mode8 No-Discharge] deficit: deficit=%sW hold-soc=%s%% -> push=0W", deficit, battery_capacity)
-            
+
             # Apply the user bias. This is a fixed constant so is applied after the target is calculated.
             pushmode_power = pushmode_power + pushmode_bias
 
@@ -2620,7 +2620,6 @@ NUMBER_TYPES: Sequence["SolaxModbusNumberEntityDescription"] = [
         allowedtypes=AC | HYBRID | GEN4 | GEN5 | GEN6,
         native_min_value=-30000,
         native_max_value=30000,
-        native_step=100,
         native_unit_of_measurement=UnitOfPower.WATT,
         device_class=NumberDeviceClass.POWER,
         initvalue=0,
